@@ -3,7 +3,7 @@
 
 Thanks for contributing to Home Server Installer.
 
-This repository is a Home Server Project fork of Project Bluefin Knuckle, adapted for a signed, direct-install uCore workflow.
+Home Server Installer lives in the `installer/` directory of Home Server Gina. It adapts Project Bluefin Knuckle for signed, direct installation of Gina and uCore images.
 
 ## Before making changes
 
@@ -19,8 +19,8 @@ For larger behavioral changes, open an issue first so the scope can be discussed
 ## Clone
 
 ```bash
-git clone https://github.com/home-server-project/home-server-installer.git
-cd home-server-installer
+git clone https://github.com/home-server-project/home-server-gina.git
+cd home-server-gina/installer
 ```
 
 ## Go development
