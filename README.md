@@ -95,7 +95,7 @@ Gina deliberately keeps its custom layer small, so the individual tools remain u
 | Homebrew | Optional CLI software through the verified uBlue Brew bootc integration |
 | VirtUI Manager | Terminal libvirt/QEMU virtual machine manager — Gina HCI only |
 
-The Fedora software added directly by Gina is declared in [`build_files/software.env`](build_files/software.env). Fedora packages follow the Fedora/uCore package sources. UPSide and VirtUI Manager are consumed as verified RPM artifacts from [Home Server Packages](https://github.com/home-server-project/home-server-packages). Homebrew integration is supplied by [uBlue Brew](https://github.com/ublue-os/brew), resolved to an exact signed digest for each build.
+The Fedora software added directly by Gina is declared in [`build_files/software.env`](build_files/software.env). Fedora packages follow the Fedora/uCore package sources. UPSide and VirtUI Manager are consumed as verified RPM artifacts from [Home Server Packages](https://github.com/home-server-project/packages). Homebrew integration is supplied by [uBlue Brew](https://github.com/ublue-os/brew), resolved to an exact signed digest for each build.
 
 Everything else stays as close as possible to upstream uCore.
 
@@ -162,7 +162,7 @@ Then reboot.
 
 The scheduled GitHub Actions workflow rebuilds Gina weekly from the current upstream uCore LTS images. Relevant repository changes and manual workflow runs can also build the stable images. The testing workflow is manual-only.
 
-Fedora/uCore system content follows the upstream base images. UPSide and VirtUI Manager follow the verified `:stable` artifacts published by Home Server Packages. uBlue Brew follows its current `:latest` image, which Gina resolves to an exact digest and verifies with the uBlue signing key before composition. Homebrew updates its metadata normally through `brew update`; installed formula upgrades remain administrator-controlled.
+Fedora/uCore system content follows the upstream base images. UPSide and VirtUI Manager use the `:stable-f45` artifacts that Home Server Packages validates on Fedora 45. uBlue Brew follows its current `:latest` image, which Gina resolves to an exact digest and verifies with the uBlue signing key before composition. Homebrew updates its metadata normally through `brew update`; installed formula upgrades remain administrator-controlled.
 
 The build then rechunks, publishes and signs the resulting images.
 
@@ -242,7 +242,7 @@ ARM64 is not currently published by Gina.
 - [Universal Blue image-template](https://github.com/ublue-os/image-template)
 - [uBlue Brew](https://github.com/ublue-os/brew)
 - [Homebrew](https://brew.sh/)
-- [Home Server Packages](https://github.com/home-server-project/home-server-packages)
+- [Home Server Packages](https://github.com/home-server-project/packages)
 - [Home Server Rose](https://github.com/home-server-project/home-server-rose)
 - [Home Server Project](https://github.com/home-server-project)
 - [Home Server Installer](installer/)
