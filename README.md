@@ -119,7 +119,7 @@ Kernel regressions and kernel issues remain upstream issues.
 
 For a fresh installation, there are two installation-media options:
 
-- **Generic Installer ISO** — open the [latest Home Server Installer release](https://github.com/home-server-project/home-server-installer/releases/latest), download the published ISO and configure your password and/or SSH access during installation.
+- **Generic Installer ISO** — open the [Home Server Installer v1.1.0 release](https://github.com/home-server-project/home-server-gina/releases/tag/v1.1.0), download the published ISO and configure your password and/or SSH access during installation.
 - **Personalized Builder ISO** — use [Home Server Gina Builder](https://github.com/home-server-project/home-server-gina-builder) to create fresh installation media with your SSH public key already embedded.
 
 Both use the current published Home Server Installer release. In the Installer, choose one of the Gina targets:
@@ -127,7 +127,7 @@ Both use the current published Home Server Installer release. In the Installer, 
 - **Home Server Gina LTS** — `ghcr.io/home-server-project/home-server-gina:lts`
 - **Home Server Gina HCI LTS** — `ghcr.io/home-server-project/home-server-gina-hci:lts`
 
-The Installer also supports selected upstream uCore LTS targets. See the [Home Server Installer README](https://github.com/home-server-project/home-server-installer) for the complete current target list, installation behavior, storage layout, SSH access and testing notes.
+The Installer also supports selected upstream uCore LTS targets. See the [Home Server Installer README](installer/) for the complete current target list, installation behavior, storage layout, SSH access and testing notes.
 
 The Installer downloads, verifies and installs the selected image directly as the first bootable deployment. An internet connection is required during the normal installation path.
 
@@ -165,9 +165,9 @@ The workflow signs the exact image digest published to GHCR. Successful builds a
 lts-YYYYMMDD-<git-sha>
 ```
 
-A GitHub Release is created only after both the regular and HCI images are available with matching release tags.
+A Gina LTS release is created only after both the regular and HCI images are available with matching release tags.
 
-These Gina GitHub Releases describe the signed Gina and Gina HCI operating-system image builds. Bootable installation media is published separately by [Home Server Installer](https://github.com/home-server-project/home-server-installer/releases/latest).
+These Gina GitHub Releases describe the signed Gina and Gina HCI operating-system image builds. Bootable installation media has a separate versioned release, [Home Server Installer v1.1.0](https://github.com/home-server-project/home-server-gina/releases/tag/v1.1.0).
 
 Testing builds use the separate moving `:testing` tag plus a matching immutable testing tag and do not create GitHub Releases.
 
@@ -235,7 +235,7 @@ ARM64 is not currently published by Gina.
 - [Home Server Rose](https://github.com/home-server-project/home-server-rose)
 - [Home Server Project](https://github.com/home-server-project)
 - [Home Server Gina Builder](https://github.com/home-server-project/home-server-gina-builder)
-- [Home Server Installer](https://github.com/home-server-project/home-server-installer)
+- [Home Server Installer](installer/)
 
 </details>
 
