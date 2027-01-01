@@ -41,6 +41,13 @@ small Home Server Project tool layer
 
 Home Server Gina is an independent community project and is not affiliated with or endorsed by Universal Blue or the Fedora Project.
 
+## Download the installer ISO
+
+Use the same ISO to install Home Server Gina or Gina HCI. Choose your edition during installation.
+
+- [Download v1.1.0 for amd64 from GitHub](https://github.com/home-server-project/home-server-gina/releases/download/v1.1.0/home-server-installer-v1.1.0-amd64.iso)
+- [Download from SourceForge](https://sourceforge.net/projects/homeservergina/files/hsp-gina-installer.iso/download) (alternative)
+
 ## Other Home Server Project OS
 
 Prefer a slower-moving Enterprise Linux 10 foundation with a broader built-in home-server toolkit? See [Home Server Rose](https://github.com/home-server-project/home-server-rose).
