@@ -73,7 +73,7 @@ No unreleased changes are currently documented.
 - Installer residue checks confirm no installed `home-server-installer.service`, no `/opt/knuckle`, and no temporary signature-discovery file remain after installation.
 - The self-contained Fedora CoreOS live ISO builder supports an optional public SSH key for access to the live installer environment.
 - The builder also places that public key in a dedicated live-only `/opt/home-server-installer-ssh.pub` handoff file. The Home Server TUI reads that explicit file and merges the key into the normal installer SSH-key configuration without depending on `$HOME` or scanning the live `core` account's authorized-key files.
-- [Home Server Gina Builder](https://github.com/home-server-project/home-server-gina-builder) provides the GitHub-based personalized ISO path. Its SSH flow imports only the user's public SSH key; private keys remain on the user's own device.
+- The GitHub workflow for personalized ISOs imported only the user’s public SSH key. The private key stayed on the user’s device.
 
 ### Verified in end-to-end testing
 Clean VM runs completed through the normal installer path with no Podman wrapper, custom `PATH`, service stop, or signature bypass.
