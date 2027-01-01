@@ -26,9 +26,7 @@ The selected target disk is intentionally erased and repartitioned as part of in
 
 The installer supports a local password and SSH authorized keys for the primary user.
 
-Only SSH **public keys** belong in the installer ISO or future Builder workflow. Private SSH keys must remain on the user's own device and must never be embedded in an ISO or committed to this repository.
-
-The planned [Home Server uCore Builder](https://github.com/home-server-project/home-server-ucore-builder) will use a public SSH key supplied through GitHub Secrets when creating a personalized ISO. The corresponding private key remains local to the user.
+Only SSH **public keys** belong in the installer ISO. Private SSH keys must remain on the user's own device and must never be embedded in an ISO or committed to this repository.
 
 ## Installed-system cleanup
 
@@ -40,4 +38,4 @@ Secure Boot must be disabled during the current V1 installation path. After inst
 
 ## Reporting security issues
 
-Please use the GitHub security reporting features for the [Home Server Installer repository](https://github.com/home-server-project/home-server-installer) rather than opening a public issue for a vulnerability.
+Open the [Home Server Gina Security page](https://github.com/home-server-project/home-server-gina/security) and select **Report a vulnerability** if available. If you don’t see that option, ask the maintainers for a private reporting channel. Keep vulnerability details out of public issues.
