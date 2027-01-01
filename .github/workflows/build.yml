@@ -6,15 +6,22 @@ on:
     branches:
       - main
     paths-ignore:
-      - 'THIRD_PARTY_NOTICES.md'
+      - '**/*.md'
+      - '**/*.mdx'
+      - '**/*.rst'
+      - '**/*.adoc'
+      - '**/docs/**'
   schedule:
     - cron: '45 3 * * 6'  # Saturday at 3:45am UTC
   push:
     branches:
       - main
     paths-ignore:
-      - '**/README.md'
-      - 'THIRD_PARTY_NOTICES.md'
+      - '**/*.md'
+      - '**/*.mdx'
+      - '**/*.rst'
+      - '**/*.adoc'
+      - '**/docs/**'
   workflow_dispatch:
 
 env:
