@@ -76,7 +76,7 @@ Gina deliberately keeps its custom layer small, so the individual tools remain u
 | Homebrew | Optional CLI software through the verified uBlue Brew bootc integration |
 | VirtUI Manager | Terminal libvirt/QEMU virtual machine manager — Gina HCI only |
 
-The Fedora software added directly by Gina is declared in [`build_files/software.env`](build_files/software.env). Fedora packages follow the Fedora/uCore package sources. UPSide and VirtUI Manager are consumed as verified RPM artifacts from [Home Server Packages](https://github.com/home-server-project/home-server-packages). Homebrew integration is supplied by [uBlue Brew](https://github.com/ublue-os/brew), resolved to an exact signed digest for each build.
+The Fedora software added directly by Gina is declared in [`build_files/software.env`](build_files/software.env). Fedora packages follow the Fedora/uCore package sources. UPSide and VirtUI Manager are consumed as verified RPM artifacts from [Home Server Packages](https://github.com/home-server-project/packages). Homebrew integration is supplied by [uBlue Brew](https://github.com/ublue-os/brew), resolved to an exact signed digest for each build.
 
 Everything else stays as close as possible to upstream uCore.
 
@@ -226,7 +226,7 @@ ARM64 is not currently published by Gina.
 - [Universal Blue image-template](https://github.com/ublue-os/image-template)
 - [uBlue Brew](https://github.com/ublue-os/brew)
 - [Homebrew](https://brew.sh/)
-- [Home Server Packages](https://github.com/home-server-project/home-server-packages)
+- [Home Server Packages](https://github.com/home-server-project/packages)
 - [Home Server Rose](https://github.com/home-server-project/home-server-rose)
 - [Home Server Project](https://github.com/home-server-project)
 - [Home Server Gina Builder](https://github.com/home-server-project/home-server-gina-builder)

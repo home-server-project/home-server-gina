@@ -14,7 +14,7 @@ Universal Blue uCore is itself built on Fedora CoreOS. Home Server Project does 
 
 UPSide and VirtUI Manager are consumed as verified RPM artifacts from the Home Server Packages repository:
 
-https://github.com/home-server-project/home-server-packages
+https://github.com/home-server-project/packages
 
 That repository owns their upstream version tracking, exact source provenance, package build, license retention and Fedora/Enterprise Linux validation.
 
