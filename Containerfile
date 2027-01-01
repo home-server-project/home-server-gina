@@ -2,9 +2,9 @@
 # These values are the normal local-build defaults.
 ARG UCORE_IMAGE=ghcr.io/ublue-os/ucore:lts
 ARG IMAGE_REPOSITORY=ghcr.io/home-server-project/home-server-gina
-ARG UPSIDE_PACKAGE_IMAGE=ghcr.io/home-server-project/cockpit-upside:stable
+ARG UPSIDE_PACKAGE_IMAGE=ghcr.io/home-server-project/cockpit-upside:stable-f45
 ARG BREW_IMAGE=ghcr.io/ublue-os/brew:latest
-ARG VIRTUI_MANAGER_PACKAGE_IMAGE=ghcr.io/home-server-project/virtui-manager:stable
+ARG VIRTUI_MANAGER_PACKAGE_IMAGE=ghcr.io/home-server-project/virtui-manager:stable-f45
 
 
 FROM scratch AS ctx

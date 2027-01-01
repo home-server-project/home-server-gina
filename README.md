@@ -1,10 +1,11 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/home-server-project/.github/main/logo/banner-navy-mid.png" alt="Home Server Project banner">
+  <img src="https://raw.githubusercontent.com/home-server-project/.github/main/logo/banner-download.png" alt="Home Server Project — Download, Install, Deploy">
 </p>
 
 # Home Server Gina
 
-[![LTS build](https://github.com/home-server-project/home-server-gina/actions/workflows/build.yml/badge.svg)](https://github.com/home-server-project/home-server-gina/actions/workflows/build.yml)
+[![LTS build](https://github.com/home-server-project/home-server-gina/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/home-server-project/home-server-gina/actions/workflows/build.yml) 
+[![Testing build](https://github.com/home-server-project/home-server-gina/actions/workflows/build-testing.yml/badge.svg?branch=testing)](https://github.com/home-server-project/home-server-gina/actions/workflows/build-testing.yml)
 
 > [!IMPORTANT]
 > Home Server Gina is a thin downstream Home Server Project image layer. It is **not a fork of Fedora CoreOS or Universal Blue uCore**, and it does not replace their operating-system engineering.
@@ -12,6 +13,10 @@
 > The kernel, Fedora CoreOS base, bootc/rpm-ostree stack, storage stack, virtualization stack, container stack, drivers and core uCore functionality remain upstream.
 
 Home Server Gina is built on [Universal Blue uCore](https://github.com/ublue-os/ucore) LTS, with a deliberately small home-server administration and UPS tooling layer added on top.
+
+## Announcements
+
+2026.08.18 - [Homebrew](https://github.com/ublue-os/brew) integrated to Gina, few packages been removed like micro, btop, fastfetch, superfile. Installation availeble via `brew install <package_name>`
 
 ## Upstream foundation
 
@@ -35,6 +40,20 @@ small Home Server Project tool layer
 ```
 
 Home Server Gina is an independent community project and is not affiliated with or endorsed by Universal Blue or the Fedora Project.
+
+## Download the installer ISO
+
+One ISO supports all 11 editions. During installation, choose an image family, then select your edition.
+
+| Image family | Minimal | Standard server | HCI (virtualization) |
+| --- | --- | --- | --- |
+| **Home Server Gina** | — | Home Server Gina LTS | Home Server Gina HCI LTS |
+| Universal Blue uCore | uCore Minimal LTS | uCore LTS | uCore HCI LTS |
+| Universal Blue uCore with NVIDIA Open | uCore Minimal LTS NVIDIA Open | uCore LTS NVIDIA Open | uCore HCI LTS NVIDIA Open |
+| Universal Blue uCore with NVIDIA LTS | uCore Minimal LTS NVIDIA LTS | uCore LTS NVIDIA LTS | uCore HCI LTS NVIDIA LTS |
+
+- [Download v1.1.0 for amd64 from GitHub](https://github.com/home-server-project/home-server-gina/releases/download/v1.1.0/home-server-installer-v1.1.0-amd64.iso)
+- [Download from SourceForge](https://sourceforge.net/projects/home-server-project/files/hsp-gina-installer.iso/download) (alternative)
 
 ## Other Home Server Project OS
 
@@ -112,17 +131,14 @@ Kernel regressions and kernel issues remain upstream issues.
 
 ### Fresh install
 
-For a fresh installation, there are two installation-media options:
+[Download the installer ISO](#download-the-installer-iso) from GitHub Releases or SourceForge. Boot from the ISO and follow the prompts to configure storage and set up a password, SSH access or both.
 
-- **Generic Installer ISO** — open the [latest Home Server Installer release](https://github.com/home-server-project/home-server-installer/releases/latest), download the published ISO and configure your password and/or SSH access during installation.
-- **Personalized Builder ISO** — use [Home Server Gina Builder](https://github.com/home-server-project/home-server-gina-builder) to create fresh installation media with your SSH public key already embedded.
-
-Both use the current published Home Server Installer release. In the Installer, choose one of the Gina targets:
+For Gina, choose one of these two editions.
 
 - **Home Server Gina LTS** — `ghcr.io/home-server-project/home-server-gina:lts`
 - **Home Server Gina HCI LTS** — `ghcr.io/home-server-project/home-server-gina-hci:lts`
 
-The Installer also supports selected upstream uCore LTS targets. See the [Home Server Installer README](https://github.com/home-server-project/home-server-installer) for the complete current target list, installation behavior, storage layout, SSH access and testing notes.
+The Installer also supports selected upstream uCore LTS targets. See the [Home Server Installer README](installer/) for the complete current target list, installation behavior, storage layout, SSH access and testing notes.
 
 The Installer downloads, verifies and installs the selected image directly as the first bootable deployment. An internet connection is required during the normal installation path.
 
@@ -146,7 +162,7 @@ Then reboot.
 
 The scheduled GitHub Actions workflow rebuilds Gina weekly from the current upstream uCore LTS images. Relevant repository changes and manual workflow runs can also build the stable images. The testing workflow is manual-only.
 
-Fedora/uCore system content follows the upstream base images. UPSide and VirtUI Manager follow the verified `:stable` artifacts published by Home Server Packages. uBlue Brew follows its current `:latest` image, which Gina resolves to an exact digest and verifies with the uBlue signing key before composition. Homebrew updates its metadata normally through `brew update`; installed formula upgrades remain administrator-controlled.
+Fedora/uCore system content follows the upstream base images. UPSide and VirtUI Manager use the `:stable-f45` artifacts that Home Server Packages validates on Fedora 45. uBlue Brew follows its current `:latest` image, which Gina resolves to an exact digest and verifies with the uBlue signing key before composition. Homebrew updates its metadata normally through `brew update`; installed formula upgrades remain administrator-controlled.
 
 The build then rechunks, publishes and signs the resulting images.
 
@@ -160,9 +176,9 @@ The workflow signs the exact image digest published to GHCR. Successful builds a
 lts-YYYYMMDD-<git-sha>
 ```
 
-A GitHub Release is created only after both the regular and HCI images are available with matching release tags.
+A Gina LTS release is created only after both the regular and HCI images are available with matching release tags.
 
-These Gina GitHub Releases describe the signed Gina and Gina HCI operating-system image builds. Bootable installation media is published separately by [Home Server Installer](https://github.com/home-server-project/home-server-installer/releases/latest).
+These Gina GitHub Releases describe the signed Gina and Gina HCI operating-system image builds. Bootable installation media has a separate versioned release, [Home Server Installer v1.1.0](https://github.com/home-server-project/home-server-gina/releases/tag/v1.1.0).
 
 Testing builds use the separate moving `:testing` tag plus a matching immutable testing tag and do not create GitHub Releases.
 
@@ -229,8 +245,7 @@ ARM64 is not currently published by Gina.
 - [Home Server Packages](https://github.com/home-server-project/packages)
 - [Home Server Rose](https://github.com/home-server-project/home-server-rose)
 - [Home Server Project](https://github.com/home-server-project)
-- [Home Server Gina Builder](https://github.com/home-server-project/home-server-gina-builder)
-- [Home Server Installer](https://github.com/home-server-project/home-server-installer)
+- [Home Server Installer](installer/)
 
 </details>
 
