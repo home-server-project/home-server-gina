@@ -131,12 +131,9 @@ Kernel regressions and kernel issues remain upstream issues.
 
 ### Fresh install
 
-For a fresh installation, there are two installation-media options:
+[Download the installer ISO](#download-the-installer-iso) from GitHub Releases or SourceForge. Boot from the ISO and follow the prompts to configure storage and set up a password, SSH access or both.
 
-- **Generic Installer ISO** — open the [Home Server Installer v1.1.0 release](https://github.com/home-server-project/home-server-gina/releases/tag/v1.1.0), download the published ISO and configure your password and/or SSH access during installation.
-- **Personalized Builder ISO** — use [Home Server Gina Builder](https://github.com/home-server-project/home-server-gina-builder) to create fresh installation media with your SSH public key already embedded.
-
-Both use the current published Home Server Installer release. In the Installer, choose one of the Gina targets:
+For Gina, choose one of these two editions.
 
 - **Home Server Gina LTS** — `ghcr.io/home-server-project/home-server-gina:lts`
 - **Home Server Gina HCI LTS** — `ghcr.io/home-server-project/home-server-gina-hci:lts`
@@ -248,7 +245,6 @@ ARM64 is not currently published by Gina.
 - [Home Server Packages](https://github.com/home-server-project/home-server-packages)
 - [Home Server Rose](https://github.com/home-server-project/home-server-rose)
 - [Home Server Project](https://github.com/home-server-project)
-- [Home Server Gina Builder](https://github.com/home-server-project/home-server-gina-builder)
 - [Home Server Installer](installer/)
 
 </details>
