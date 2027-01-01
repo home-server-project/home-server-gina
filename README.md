@@ -52,7 +52,7 @@ One ISO supports all 11 editions. During installation, choose an image family, t
 | Universal Blue uCore with NVIDIA Open | uCore Minimal LTS NVIDIA Open | uCore LTS NVIDIA Open | uCore HCI LTS NVIDIA Open |
 | Universal Blue uCore with NVIDIA LTS | uCore Minimal LTS NVIDIA LTS | uCore LTS NVIDIA LTS | uCore HCI LTS NVIDIA LTS |
 
-- [Download v1.1.0 for amd64 from GitHub](https://github.com/home-server-project/home-server-gina/releases/download/v1.1.0/home-server-installer-v1.1.0-amd64.iso)
+- [Download from GitHub](https://github.com/home-server-project/home-server-gina/releases/download/v1.1.0/home-server-installer-v1.1.0-amd64.iso)
 - [Download from SourceForge](https://sourceforge.net/projects/home-server-project/files/hsp-gina-installer.iso/download) (alternative)
 
 ## Other Home Server Project OS
