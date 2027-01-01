@@ -43,7 +43,14 @@ Home Server Gina is an independent community project and is not affiliated with 
 
 ## Download the installer ISO
 
-Use the same ISO to install Home Server Gina or Gina HCI. Choose your edition during installation.
+One ISO supports all 11 editions. During installation, choose an image family, then select your edition.
+
+| Image family | Minimal | Standard server | HCI (virtualization) |
+| --- | --- | --- | --- |
+| **Home Server Gina** | — | Home Server Gina LTS | Home Server Gina HCI LTS |
+| Universal Blue uCore | uCore Minimal LTS | uCore LTS | uCore HCI LTS |
+| Universal Blue uCore with NVIDIA Open | uCore Minimal LTS NVIDIA Open | uCore LTS NVIDIA Open | uCore HCI LTS NVIDIA Open |
+| Universal Blue uCore with NVIDIA LTS | uCore Minimal LTS NVIDIA LTS | uCore LTS NVIDIA LTS | uCore HCI LTS NVIDIA LTS |
 
 - [Download v1.1.0 for amd64 from GitHub](https://github.com/home-server-project/home-server-gina/releases/download/v1.1.0/home-server-installer-v1.1.0-amd64.iso)
 - [Download from SourceForge](https://sourceforge.net/projects/homeservergina/files/hsp-gina-installer.iso/download) (alternative)
