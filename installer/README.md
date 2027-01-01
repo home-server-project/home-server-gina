@@ -13,42 +13,20 @@ Home Server Installer is based on [Project Bluefin Knuckle](https://github.com/p
 
 ## Get the installer
 
-There are two supported ways to get installation media.
+[Download the official amd64 ISO](https://github.com/home-server-project/home-server-gina#download-the-installer-iso) from GitHub Releases or SourceForge. The [GitHub release](https://github.com/home-server-project/home-server-gina/releases/tag/v1.1.0) also includes checksums and signed release artifacts.
 
-### Official release ISO
-
-[**Open Home Server Installer v1.1.0**](https://github.com/home-server-project/home-server-gina/releases/tag/v1.1.0) and download the published amd64 ISO.
-
-This is the simplest path. The release ISO is generic: boot it, choose the operating-system image, then configure the user, password and/or SSH access during installation.
-
-Each Installer release publishes its own ISO, checksum and signed release artifacts. That ISO stays tied to the Installer release and Fedora CoreOS live environment used when that release was built. The selected Gina/uCore LTS image is still downloaded during installation, so the operating-system image itself is not embedded or frozen inside the ISO.
-
-### Personalized ISO with Gina Builder
-
-[Home Server Gina Builder](https://github.com/home-server-project/home-server-gina-builder) is optional. It creates a personalized ISO with your SSH public key already embedded, so you do not need to type or paste that key during installation.
-
-The Builder uses the latest published Home Server Installer release, then builds fresh installation media from that released Installer code and the current Fedora CoreOS stable live image available when the Builder workflow runs.
-
-<details>
-<summary><strong>Which ISO should I use?</strong></summary>
-
-- **Official release ISO** — easiest generic download; configure password or SSH access during installation.
-- **Gina Builder ISO** — useful when you want your SSH public key already included and a freshly built Fedora CoreOS live environment.
-
-</details>
+The ISO contains the live installer. You’ll need an internet connection to download the selected operating system during installation.
 
 ## How it fits
 
-- Boot either the official release ISO or a personalized Builder ISO.
-- Home Server Installer collects the installation choices and downloads the selected signed Gina/uCore image.
-- The selected image is installed directly as the first bootable deployment.
+1. Boot the official ISO.
+2. Choose a Gina or uCore image, select the target disk and configure user access.
+3. The installer downloads and verifies the signed image, then installs it as the first bootable deployment.
 
 <details>
 <summary><strong>Advanced/local build</strong></summary>
 
 Run local build and test commands from the `installer/` directory of Home Server Gina.
-
-Advanced users can build Home Server Installer media locally instead of using the published ISO or Gina Builder.
 
 A local build can use the current development source or a specific released tag, and the ISO can be created with or without an SSH public key already embedded. This is useful for development, testing, custom build workflows, or users who simply want full control over how their installation media is produced.
 
@@ -185,20 +163,18 @@ VM testing has also verified that a separate attached non-target sentinel disk r
 
 The Installer can create the primary user during installation and supports a local password, SSH authorized keys, or a key-only administration path.
 
-With the **official generic ISO**, configure access during installation. You can set a password, paste an SSH public key, or enter a GitHub username so the Installer can fetch that account's published SSH public keys.
-
-With a **personalized Gina Builder ISO**, the supplied public SSH key is already available to the Installer.
+You can set a password, paste an SSH public key, or enter a GitHub username so the Installer can fetch that account's published SSH public keys.
 
 Password-backed users keep normal password-required `sudo` behavior. The SSH-key-only/passwordless administration path is available but remains part of ongoing end-to-end validation.
 
 Only public SSH keys belong in installation media. Private SSH keys must remain on the user's own computer.
 
 > [!NOTE]
-> When the ISO was built with an SSH public key attached through Home Server Gina Builder, Fedora CoreOS may still display:
+> If you embedded an SSH public key in a locally built ISO, Fedora CoreOS may display the following message.
 >
 > `No SSH authorized keys provided by Ignition or Afterburn`
 >
-> This message can be ignored for this installation path. The SSH key configured in the personalized installer ISO is handled by Home Server Installer and is not supplied through Fedora CoreOS Ignition or Afterburn.
+> Home Server Installer reads the embedded key separately from Ignition and Afterburn. Confirm that the expected key appears in the installer before proceeding.
 
 ## Image verification
 
@@ -216,7 +192,6 @@ V1 currently focuses on the signed Gina/uCore LTS installation path for x86_64 /
 <summary><strong>Project and upstream links</strong></summary>
 
 - [Home Server Gina](https://github.com/home-server-project/home-server-gina)
-- [Home Server Gina Builder](https://github.com/home-server-project/home-server-gina-builder)
 - [Home Server Project](https://github.com/home-server-project)
 - [Project Bluefin Knuckle](https://github.com/projectbluefin/knuckle)
 - [Universal Blue uCore](https://github.com/ublue-os/ucore)
