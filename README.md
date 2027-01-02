@@ -52,8 +52,7 @@ One ISO supports all 11 editions. During installation, choose an image family, t
 | Universal Blue uCore with NVIDIA Open | uCore Minimal LTS NVIDIA Open | uCore LTS NVIDIA Open | uCore HCI LTS NVIDIA Open |
 | Universal Blue uCore with NVIDIA LTS | uCore Minimal LTS NVIDIA LTS | uCore LTS NVIDIA LTS | uCore HCI LTS NVIDIA LTS |
 
-- [Download from GitHub](https://github.com/home-server-project/home-server-gina/releases/download/v1.1.0/home-server-installer-v1.1.0-amd64.iso)
-- [Download from SourceForge](https://sourceforge.net/projects/home-server-project/files/hsp-gina-installer.iso/download) (alternative)
+- [Download from SourceForge](https://sourceforge.net/projects/home-server-project/files/hsp-gina-installer.iso/download)
 
 ## Other Home Server Project OS
 
@@ -131,7 +130,7 @@ Kernel regressions and kernel issues remain upstream issues.
 
 ### Fresh install
 
-[Download the installer ISO](#download-the-installer-iso) from GitHub Releases or SourceForge. Boot from the ISO and follow the prompts to configure storage and set up a password, SSH access or both.
+[Download the installer ISO](#download-the-installer-iso) from SourceForge. Boot from the ISO and follow the prompts to configure storage and set up a password, SSH access or both.
 
 For Gina, choose one of these two editions.
 
@@ -178,7 +177,7 @@ lts-YYYYMMDD-<git-sha>
 
 A Gina LTS release is created only after both the regular and HCI images are available with matching release tags.
 
-These Gina GitHub Releases describe the signed Gina and Gina HCI operating-system image builds. Bootable installation media has a separate versioned release, [Home Server Installer v1.1.0](https://github.com/home-server-project/home-server-gina/releases/tag/v1.1.0).
+Gina GitHub Releases describe the signed Gina and Gina HCI operating-system images. The [installer ISO](#download-the-installer-iso) is versioned separately.
 
 Testing builds use the separate moving `:testing` tag plus a matching immutable testing tag and do not create GitHub Releases.
 
